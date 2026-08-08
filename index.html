@@ -1,0 +1,1750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty AI Enablement Proposal — Geeta University</title>
+  <meta name="description" content="Academic Training & Exchange Programme proposal from Geeta University, Panipat, Haryana for international partner institutions.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary-navy: #0A192F;
+      --navy-light: #112240;
+      --navy-card: #172A45;
+      --academic-gold: #D4AF37;
+      --gold-dark: #AA820A;
+      --gold-light: #F4E5B0;
+      --accent-amber: #D97706;
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --text-light: #94A3B8;
+      --bg-slate: #F8FAFC;
+      --bg-white: #FFFFFF;
+      --border-color: #E2E8F0;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(10,25,47,0.08);
+      --shadow-lg: 0 12px 28px rgba(10,25,47,0.12);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --font-heading: 'Cinzel', 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-main);
+      background-color: var(--bg-slate);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Institutional Announcement Bar */
+    .top-bar {
+      background: linear-gradient(90deg, #07111E 0%, var(--primary-navy) 50%, #07111E 100%);
+      color: var(--gold-light);
+      padding: 8px 24px;
+      font-size: 0.85rem;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 1001;
+    }
+
+    .top-bar-content {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 auto;
+      max-width: 1200px;
+      width: 100%;
+      justify-content: space-between;
+    }
+
+    .top-bar-badge {
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px solid var(--academic-gold);
+      color: var(--academic-gold);
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.75rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .partner-switcher {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+    }
+
+    .partner-input-wrapper {
+      position: relative;
+      display: inline-block;
+    }
+
+    .partner-input {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      color: #FFFFFF;
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      width: 220px;
+      transition: all 0.2s;
+    }
+
+    .partner-input:focus {
+      outline: none;
+      background: rgba(255, 255, 255, 0.2);
+      border-color: var(--academic-gold);
+      box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+    }
+
+    /* Sticky Navigation */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand-logo-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+    }
+
+    .brand-logo-img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-divider {
+      height: 32px;
+      width: 1px;
+      background: var(--border-color);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--primary-navy);
+      letter-spacing: 0.5px;
+      line-height: 1.2;
+    }
+
+    .brand-subtitle {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      letter-spacing: 0.3px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: color 0.2s;
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--primary-navy);
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--academic-gold);
+      border-radius: 2px;
+    }
+
+    .nav-cta-btn {
+      background: var(--primary-navy);
+      color: #FFFFFF;
+      padding: 8px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--primary-navy);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .nav-cta-btn:hover {
+      background: var(--navy-light);
+      border-color: var(--academic-gold);
+      box-shadow: 0 2px 8px rgba(10,25,47,0.2);
+    }
+
+    /* Container Utility */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(135deg, var(--primary-navy) 0%, #0F243E 60%, #172A45 100%);
+      color: #FFFFFF;
+      padding: 80px 0 90px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.12) 0%, rgba(0,0,0,0) 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-content {
+      z-index: 2;
+    }
+
+    .hero-institution-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      padding: 6px 14px;
+      border-radius: 30px;
+      color: var(--gold-light);
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .hero-institution-tag .gold-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--academic-gold);
+      border-radius: 50%;
+    }
+
+    .hero-title {
+      font-family: var(--font-heading);
+      font-size: 2.75rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #FFFFFF;
+      margin-bottom: 16px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-title .highlight {
+      color: var(--academic-gold);
+      position: relative;
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      color: #CBD5E1;
+      font-weight: 400;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    .hero-subtitle strong {
+      color: var(--academic-gold);
+      font-weight: 600;
+    }
+
+    .hero-intro {
+      font-size: 0.98rem;
+      color: #94A3B8;
+      margin-bottom: 36px;
+      max-width: 620px;
+      line-height: 1.7;
+      border-left: 3px solid var(--academic-gold);
+      padding-left: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--academic-gold) 0%, var(--gold-dark) 100%);
+      color: var(--primary-navy);
+      font-weight: 700;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 14px rgba(212, 175, 55, 0.3);
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+      background: linear-gradient(135deg, #E5C158 0%, #B88E12 100%);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 14px 26px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .hero-card-summary {
+      background: rgba(23, 42, 69, 0.7);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    .hero-card-header {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+
+    .hero-card-title {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      color: var(--academic-gold);
+      margin-bottom: 4px;
+    }
+
+    .hero-card-sub {
+      font-size: 0.8rem;
+      color: #94A3B8;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .hero-quick-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hero-quick-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: #E2E8F0;
+    }
+
+    .hero-quick-icon {
+      color: var(--academic-gold);
+      font-weight: bold;
+      font-size: 1rem;
+      line-height: 1;
+      margin-top: 2px;
+    }
+
+    /* Section Component Layout */
+    .section-padding {
+      padding: 90px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 56px auto;
+    }
+
+    .section-kicker {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--gold-dark);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: 2.25rem;
+      color: var(--primary-navy);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .section-description {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* About Section */
+    .about-section {
+      background-color: var(--bg-white);
+      position: relative;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .about-text-content p {
+      margin-bottom: 18px;
+      color: var(--text-main);
+      font-size: 1.02rem;
+      line-height: 1.75;
+    }
+
+    .about-highlight-box {
+      background: linear-gradient(135deg, #F8FAFC 0%, #EDF2F7 100%);
+      border-left: 4px solid var(--primary-navy);
+      padding: 20px 24px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin-top: 24px;
+    }
+
+    .about-highlight-title {
+      font-weight: 700;
+      color: var(--primary-navy);
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+
+    .about-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .gallery-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      height: 200px;
+      background-color: var(--primary-navy);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 12px 16px;
+      background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(10,25,47,0.9) 100%);
+      color: #FFFFFF;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    /* Curriculum Pillars Section */
+    .curriculum-section {
+      background-color: var(--bg-slate);
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .pillar-card {
+      background: var(--bg-white);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-color);
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--academic-gold);
+    }
+
+    .pillar-number {
+      font-family: var(--font-heading);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: rgba(212, 175, 55, 0.4);
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      line-height: 1;
+    }
+
+    .pillar-icon-wrap {
+      width: 52px;
+      height: 52px;
+      background: rgba(10, 25, 47, 0.05);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary-navy);
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+
+    .pillar-card:hover .pillar-icon-wrap {
+      background: var(--primary-navy);
+      color: var(--academic-gold);
+    }
+
+    .pillar-title {
+      font-family: var(--font-heading);
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: 12px;
+      line-height: 1.35;
+      padding-right: 32px;
+    }
+
+    .pillar-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      flex-grow: 1;
+    }
+
+    /* Track Record Section */
+    .track-record-section {
+      background: linear-gradient(180deg, var(--primary-navy) 0%, #0D1F38 100%);
+      color: #FFFFFF;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-bottom: 64px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: var(--radius-md);
+      padding: 36px 24px;
+    }
+
+    .stat-box {
+      text-align: center;
+      padding: 0 16px;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .stat-box:last-child {
+      border-right: none;
+    }
+
+    .stat-number {
+      font-family: var(--font-heading);
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: var(--academic-gold);
+      margin-bottom: 4px;
+      line-height: 1.1;
+    }
+
+    .stat-label {
+      font-size: 0.88rem;
+      color: #CBD5E1;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    .institutions-wrapper {
+      background: rgba(23, 42, 69, 0.6);
+      border-radius: var(--radius-md);
+      padding: 40px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .institutions-title {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .institutions-subtitle {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #94A3B8;
+      margin-bottom: 32px;
+    }
+
+    .institutions-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .inst-badge {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 16px;
+      border-radius: var(--radius-sm);
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #E2E8F0;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .inst-badge:hover {
+      background: rgba(212, 175, 55, 0.12);
+      border-color: var(--academic-gold);
+      transform: translateY(-2px);
+      color: var(--gold-light);
+    }
+
+    .inst-tag {
+      font-size: 0.72rem;
+      color: var(--academic-gold);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .efficacy-quote {
+      margin-top: 40px;
+      background: rgba(212, 175, 55, 0.08);
+      border-left: 3px solid var(--academic-gold);
+      padding: 20px 24px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 0.95rem;
+      color: #E2E8F0;
+      line-height: 1.6;
+    }
+
+    .efficacy-quote strong {
+      color: var(--academic-gold);
+    }
+
+    /* Trainers & Videos Section */
+    .trainers-section {
+      background-color: var(--bg-white);
+    }
+
+    .trainers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .trainer-card {
+      background: var(--bg-white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .trainer-card:hover {
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(212, 175, 55, 0.5);
+      transform: translateY(-4px);
+    }
+
+    .trainer-card.placeholder-card {
+      border: 2px dashed #CBD5E1;
+      background: #FAFAFA;
+    }
+
+    .trainer-video-container {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%; /* 16:9 Aspect Ratio */
+      background-color: #000000;
+      overflow: hidden;
+    }
+
+    .trainer-video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .trainer-video-poster {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--primary-navy) 0%, #1E3A8A 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #FFFFFF;
+      padding: 20px;
+      text-align: center;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .trainer-video-poster img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.45;
+    }
+
+    .play-btn-circle {
+      width: 56px;
+      height: 56px;
+      background: var(--academic-gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary-navy);
+      font-size: 1.4rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      z-index: 2;
+      transition: transform 0.25s ease;
+    }
+
+    .trainer-video-poster:hover .play-btn-circle {
+      transform: scale(1.12);
+      background: #E5C158;
+    }
+
+    .video-topic-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(10, 25, 47, 0.85);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      color: var(--gold-light);
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      z-index: 2;
+    }
+
+    .video-duration-tag {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(0, 0, 0, 0.8);
+      color: #FFFFFF;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 500;
+      z-index: 2;
+    }
+
+    .trainer-info {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .trainer-header {
+      margin-bottom: 12px;
+    }
+
+    .trainer-name {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: 4px;
+    }
+
+    .trainer-role {
+      font-size: 0.85rem;
+      color: var(--gold-dark);
+      font-weight: 600;
+    }
+
+    .trainer-stats-row {
+      display: flex;
+      gap: 12px;
+      margin: 12px 0 16px 0;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .trainer-stat-pill {
+      background: var(--bg-slate);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+      color: var(--primary-navy);
+      border: 1px solid #E2E8F0;
+    }
+
+    .trainer-bio {
+      font-size: 0.88rem;
+      color: var(--text-main);
+      line-height: 1.6;
+      flex-grow: 1;
+      margin-bottom: 16px;
+    }
+
+    .placeholder-badge {
+      display: inline-block;
+      background: #FEF3C7;
+      border: 1px solid #F59E0B;
+      color: #92400E;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .video-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 12px;
+    }
+
+    .btn-watch-session {
+      color: var(--primary-navy);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .btn-watch-session:hover {
+      color: var(--gold-dark);
+    }
+
+    /* Modal for Video / Schedule */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 25, 47, 0.85);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal-container {
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      max-width: 800px;
+      width: 100%;
+      box-shadow: 0 24px 48px rgba(0,0,0,0.4);
+      overflow: hidden;
+      position: relative;
+      animation: modalFadeIn 0.3s ease;
+    }
+
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .modal-header {
+      background: var(--primary-navy);
+      color: #FFFFFF;
+      padding: 20px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--academic-gold);
+    }
+
+    .modal-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      color: var(--academic-gold);
+    }
+
+    .modal-close {
+      background: none;
+      border: none;
+      color: #FFFFFF;
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .modal-body {
+      padding: 28px;
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+
+    .video-player-frame {
+      width: 100%;
+      aspect-ratio: 16/9;
+      background: #000;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Contact & CTA Section */
+    .contact-section {
+      background-color: var(--bg-slate);
+      border-top: 1px solid var(--border-color);
+    }
+
+    .cta-card-main {
+      background: linear-gradient(135deg, var(--primary-navy) 0%, #112240 100%);
+      border-radius: var(--radius-lg);
+      padding: 56px 48px;
+      color: #FFFFFF;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .cta-title {
+      font-family: var(--font-heading);
+      font-size: 2.1rem;
+      color: #FFFFFF;
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .cta-desc {
+      font-size: 1.02rem;
+      color: #CBD5E1;
+      margin-bottom: 28px;
+      line-height: 1.7;
+    }
+
+    .contact-details-box {
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .contact-detail-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .contact-detail-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-icon {
+      color: var(--academic-gold);
+      font-size: 1.2rem;
+      margin-top: 2px;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #94A3B8;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .contact-val {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    /* Footer */
+    footer {
+      background: #050C1A;
+      color: #94A3B8;
+      padding: 32px 0;
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-copy {
+      color: #64748B;
+    }
+
+    /* Form Inputs inside Modal */
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--primary-navy);
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary-navy);
+      box-shadow: 0 0 0 3px rgba(10,25,47,0.1);
+    }
+
+    /* Media Queries */
+    @media (max-width: 992px) {
+      .hero-grid, .about-grid, .cta-card-main {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid, .trainers-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stats-bar, .institutions-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stat-box {
+        border-right: none;
+        margin-bottom: 16px;
+      }
+      .hero-title {
+        font-size: 2.2rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none; /* Can be toggled */
+      }
+      .pillars-grid, .trainers-grid, .institutions-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-title {
+        font-size: 1.8rem;
+      }
+      .section-title {
+        font-size: 1.75rem;
+      }
+      .cta-card-main {
+        padding: 32px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky-header">
+    <div class="nav-container">
+      <a href="#" class="brand-logo-group">
+        <img src="assets/page_1_img_1.jpeg" alt="Geeta University Logo" class="brand-logo-img">
+        <div class="brand-divider"></div>
+        <div class="brand-text">
+          <span class="brand-title">GEETA UNIVERSITY</span>
+          <span class="brand-subtitle">PANIPAT • HARYANA • INDIA</span>
+        </div>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About GTH</a></li>
+        <li><a href="#curriculum" class="nav-link">Curriculum</a></li>
+        <li><a href="#track-record" class="nav-link">Track Record</a></li>
+        <li><a href="#trainers" class="nav-link">Trainers & Sessions</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-institution-tag">
+            <span class="gold-dot"></span>
+            Academic Training & Capacity Building Proposal
+          </div>
+          
+          <h1 class="hero-title">
+            Faculty AI Enablement — <span class="highlight">Academic Training</span> & Exchange Programme
+          </h1>
+
+          <p class="hero-subtitle">
+            A Strategic Institutional Proposal for Academic Excellence & AI Enablement
+          </p>
+
+          <p class="hero-intro">
+            Geeta University, Panipat, invites your esteemed institution to collaborate on an immersive, practitioner-led AI enablement initiative designed to transform educators into AI-first academic leaders.
+          </p>
+
+          <div class="hero-actions">
+            <a href="internationa_proposal (3) (1).pdf" target="_blank" class="btn-primary">
+              <span>View Original PDF Proposal</span>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card-summary">
+          <div class="hero-card-header">
+            <div class="hero-card-title">PROGRAMME SNAPSHOT</div>
+            <div class="hero-card-sub">Geeta Technical Hub • Executive Summary</div>
+          </div>
+          <ul class="hero-quick-list">
+            <li class="hero-quick-item">
+              <span class="hero-quick-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+              <span><strong>6 Core Modules:</strong> GenAI, Agentic Workflows, OCR Evaluation, Ethics, ML Analytics & Peer Cells</span>
+            </li>
+            <li class="hero-quick-item">
+              <span class="hero-quick-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+              <span><strong>Proven Scale:</strong> 10,000+ Students & 500+ Educators Upskilled Globally</span>
+            </li>
+            <li class="hero-quick-item">
+              <span class="hero-quick-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+              <span><strong>Practitioner Led:</strong> Delivered by GTH AI Engineers & Senior Academic Strategists</span>
+            </li>
+            <li class="hero-quick-item">
+              <span class="hero-quick-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+              <span><strong>Follow-On Guarantee:</strong> Sustainable internal innovation model long after training</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-padding about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text-content">
+          <span class="section-kicker">INSTITUTIONAL BACKGROUND</span>
+          <h2 class="section-title">The NextGen Smart Campus & Geeta Technical Hub</h2>
+          
+          <p>
+            Welcome to the NextGen Smart Campus of <strong>Geeta University</strong>. Spanning a state-of-the-art 40-acre campus in Panipat, Haryana, Geeta University carries forward the trusted legacy of the Geeta Group of Institutions (GGI). Based on the tenets of Karma coupled with a decidedly global outlook, the university blends academic rigor with cutting-edge technology.
+          </p>
+          <p>
+            Our institution represents a strategic evolution from the esteemed Geeta Engineering College into a fully realized multidisciplinary university. This transition enabled us to leverage our deep-rooted STEM foundation to rapidly scale research, establish specialized schools, and build an unparalleled technical ecosystem.
+          </p>
+          <p>
+            At the heart of this transformation is the <strong>Geeta Technical Hub (GTH)</strong> — an agile center of excellence where students and faculty collaboratively solve real-world challenges using enterprise-grade Large Language Models (LLMs), RAG architectures, and autonomous AI agents.
+          </p>
+
+          <div class="about-highlight-box">
+            <div class="about-highlight-title">Why Partner With Geeta University?</div>
+            <p style="margin: 0; font-size: 0.92rem; color: var(--text-muted);">
+              We did not simply append Artificial Intelligence to existing syllabi; we fundamentally re-architected our pedagogical model around it. We bring this exact, proven blueprint of faculty enablement directly to your campus.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-gallery-grid">
+          <div class="gallery-card">
+            <img src="assets/page_5_img_2.jpeg" alt="GTH AI Lab Session">
+            <div class="gallery-caption">Geeta Technical Hub — AI Training Lab</div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/page_5_img_4.jpeg" alt="Massive Hackathon">
+            <div class="gallery-caption">Campus Hackathons & Ideathons</div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/page_5_img_6.jpeg" alt="Faculty FDP Session">
+            <div class="gallery-caption">Faculty Development Program (FDP)</div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/page_1_img_2.jpeg" alt="Geeta University Campus">
+            <div class="gallery-caption">40-Acre NextGen Smart Campus</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curriculum Pillars Section -->
+  <section id="curriculum" class="section-padding curriculum-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">CURRICULUM ARCHITECTURE</span>
+        <h2 class="section-title">What the Training Programme Covers</h2>
+        <p class="section-description">
+          Drawing directly from the practical work executed at Geeta Technical Hub, our curriculum moves beyond basic AI literacy into scalable, hands-on academic implementation.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Pillar 1 -->
+        <div class="pillar-card">
+          <span class="pillar-number">01</span>
+          <div class="pillar-icon-wrap">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="pillar-title">Generative & Agentic AI Foundations</h3>
+          <p class="pillar-desc">
+            Hands-on integration of Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) pipelines, and Agentic AI workflows (LangChain, LangGraph) for practical classroom instruction and administrative automation.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="pillar-card">
+          <span class="pillar-number">02</span>
+          <div class="pillar-icon-wrap">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3 class="pillar-title">AI Lesson Design & Automated Assessment</h3>
+          <p class="pillar-desc">
+            Practical frameworks for embedding AI into existing institutional curricula. Includes deploying custom OCR and LLM-based evaluation systems to streamline grading, generate question banks, and personalize student feedback.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="pillar-card">
+          <span class="pillar-number">03</span>
+          <div class="pillar-icon-wrap">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+          </div>
+          <h3 class="pillar-title">Interdisciplinary Domain AI Integration</h3>
+          <p class="pillar-desc">
+            Specialized modules focused on embedding AI across diverse fields — healthcare, agriculture, business, and humanities — ensuring contextual relevance and cross-functional research innovation.
+          </p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="pillar-card">
+          <span class="pillar-number">04</span>
+          <div class="pillar-icon-wrap">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="pillar-title">AI Ethics, Cybersecurity & Privacy</h3>
+          <p class="pillar-desc">
+            Strategic modules designed for institutional leadership. Covers academic integrity, threat intelligence, secure cloud deployment, and navigating complex policy questions around safe AI adoption.
+          </p>
+        </div>
+
+        <!-- Pillar 5 -->
+        <div class="pillar-card">
+          <span class="pillar-number">05</span>
+          <div class="pillar-icon-wrap">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h3 class="pillar-title">Applied ML & Data Analytics</h3>
+          <p class="pillar-desc">
+            Immersive sessions on predictive modeling, data visualization (Power BI, Tableau), and programming (Python, Java), equipping educators and students to turn raw data into strategic insights.
+          </p>
+        </div>
+
+        <!-- Pillar 6 -->
+        <div class="pillar-card">
+          <span class="pillar-number">06</span>
+          <div class="pillar-icon-wrap">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          </div>
+          <h3 class="pillar-title">Sustainable Peer-Led Ecosystems</h3>
+          <p class="pillar-desc">
+            A proven blueprint for establishing internal technical innovation cells (modeled after Geeta Technical Hub) to foster continuous, peer-led professional development long after training concludes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Track Record Section -->
+  <section id="track-record" class="section-padding track-record-section">
+    <div class="container">
+      <div class="section-header" style="color: #FFFFFF;">
+        <span class="section-kicker" style="color: var(--academic-gold);">PROVEN AT SCALE</span>
+        <h2 class="section-title" style="color: #FFFFFF;">Track Record & Institutional Reach</h2>
+        <p class="section-description" style="color: #CBD5E1;">
+          Our proposed training programme is not an experiment — it is the continuation of a robust body of work executed across leading global and national academic ecosystems.
+        </p>
+      </div>
+
+      <!-- Stat Counters Bar -->
+      <div class="stats-bar">
+        <div class="stat-box">
+          <div class="stat-number">10,000+</div>
+          <div class="stat-label">Students Trained in Emerging Technologies</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Faculty, Teachers & Principals Upskilled</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">26</div>
+          <div class="stat-label">Expert Technical Trainers Across AI/ML Domains</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">55%</div>
+          <div class="stat-label">Improvement in Student Coding Accuracy</div>
+        </div>
+      </div>
+
+      <!-- Institutions Reached Grid -->
+      <div class="institutions-wrapper">
+        <h3 class="institutions-title">The Multiplier Effect: Institutions Reached</h3>
+        <p class="institutions-subtitle">Recent training cohorts include leadership, faculty, and students from:</p>
+        
+        <div class="institutions-grid">
+          <div class="inst-badge">
+            <span class="inst-tag">International Partner</span>
+            <span>Murdoch University, Australia</span>
+          </div>
+          <div class="inst-badge">
+            <span class="inst-tag">University Partner</span>
+            <span>GNA University, India</span>
+          </div>
+          <div class="inst-badge">
+            <span class="inst-tag">School Leadership</span>
+            <span>Delhi Public School (DPS), Jind</span>
+          </div>
+          <div class="inst-badge">
+            <span class="inst-tag">Government Initiative</span>
+            <span>Government Schools, Haryana</span>
+          </div>
+          <div class="inst-badge">
+            <span class="inst-tag">Home Campus</span>
+            <span>Geeta University, India</span>
+          </div>
+          <div class="inst-badge">
+            <span class="inst-tag">School Network</span>
+            <span>Geeta Vidya Mandir, India</span>
+          </div>
+          <div class="inst-badge">
+            <span class="inst-tag">School Network</span>
+            <span>KualaKubs Chain of Schools</span>
+          </div>
+          <div class="inst-badge">
+            <span class="inst-tag">Regional Network</span>
+            <span>Cross-Disciplinary Regional Faculty</span>
+          </div>
+        </div>
+
+        <div class="efficacy-quote">
+          <strong>The Follow-On Model (Proof of Efficacy):</strong> Institutions participating in our faculty and principal training sessions have asked, almost without exception, for our trainers to return for follow-on visits directly for their students. This demonstrates that our training is immediately applicable, highly practical, and deeply engaging.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet the Trainers + Sample Videos Section -->
+  <section id="trainers" class="section-padding trainers-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">EXPERT FACULTY & TRAINERS</span>
+        <h2 class="section-title">Meet the Trainers & Sample Sessions</h2>
+        <p class="section-description">
+          Delivered by seasoned academicians, corporate technology leaders, and hands-on AI engineers from Geeta Technical Hub. Click any card to preview sample session topics.
+        </p>
+      </div>
+
+      <div class="trainers-grid">
+        <!-- Trainer 1: Kartavya Baluja -->
+        <div class="trainer-card">
+          <div class="trainer-video-container">
+            <iframe src="https://www.youtube.com/embed/FDiOrD7ci-A" title="Agentic AI by Kartavya | Geeta University" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="trainer-info">
+            <div class="trainer-header">
+              <h3 class="trainer-name">Kartavya Baluja</h3>
+              <div class="trainer-role">AI Engineer, Geeta Technical Hub</div>
+            </div>
+            <div class="trainer-stats-row">
+              <span class="trainer-stat-pill">3.5 Yrs Exp</span>
+              <span class="trainer-stat-pill">300+ Students</span>
+              <span class="trainer-stat-pill">800+ Hours</span>
+            </div>
+            <p class="trainer-bio">
+              Forward-thinking engineer specializing in Generative and Agentic AI (LLMs, RAG pipelines, LangChain, LangGraph). Builds custom enterprise AI platforms, campus communication systems, and automated exam evaluation pipelines.
+            </p>
+            <div class="video-actions">
+              <button class="btn-watch-session" onclick="playTrainerVideo('Kartavya Baluja', 'Agentic AI Architecture & LangChain Workflows', 'FDiOrD7ci-A')">
+                <span>Expand Session</span>
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </button>
+              <a href="https://youtu.be/FDiOrD7ci-A" target="_blank" rel="noopener noreferrer" class="btn-watch-session" style="color: var(--text-muted); font-size: 0.8rem;">
+                <span>YouTube</span>
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trainer 2: Mohamad Jaid (Zaid) -->
+        <div class="trainer-card">
+          <div class="trainer-video-container">
+            <iframe src="https://www.youtube.com/embed/uHOOJIDbcqQ" title="Generative AI & prompt Engineering by Jaid | Geeta University" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="trainer-info">
+            <div class="trainer-header">
+              <h3 class="trainer-name">Mohamad Jaid (Zaid)</h3>
+              <div class="trainer-role">AI & ML Specialist, Geeta Technical Hub</div>
+            </div>
+            <div class="trainer-stats-row">
+              <span class="trainer-stat-pill">3 Yrs Exp</span>
+              <span class="trainer-stat-pill">250+ Students</span>
+              <span class="trainer-stat-pill">600+ Hours</span>
+            </div>
+            <p class="trainer-bio">
+              AI & ML specialist focusing on GenAI, Large Language Models, and RAG pipelines (LangChain, PyTorch). Developed RAG-powered AI Avatar Tutor, conversational chatbots, and real-time YOLOv8 engagement tracking systems.
+            </p>
+            <div class="video-actions">
+              <button class="btn-watch-session" onclick="playTrainerVideo('Mohamad Jaid', 'Generative AI & Prompt Engineering', 'uHOOJIDbcqQ')">
+                <span>Expand Session</span>
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </button>
+              <a href="https://youtu.be/uHOOJIDbcqQ" target="_blank" rel="noopener noreferrer" class="btn-watch-session" style="color: var(--text-muted); font-size: 0.8rem;">
+                <span>YouTube</span>
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trainer 3: Maninder Singh -->
+        <div class="trainer-card">
+          <div class="trainer-video-container">
+            <iframe src="https://www.youtube.com/embed/jIV6gopLoU8" title="Linear Regression by Maninder Singh | Geeta University" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="trainer-info">
+            <div class="trainer-header">
+              <h3 class="trainer-name">Maninder Singh</h3>
+              <div class="trainer-role">Technical Trainer, Geeta University</div>
+            </div>
+            <div class="trainer-stats-row">
+              <span class="trainer-stat-pill">4.5 Yrs Exp</span>
+              <span class="trainer-stat-pill">400+ Students</span>
+              <span class="trainer-stat-pill">1000+ Hours</span>
+            </div>
+            <p class="trainer-bio">
+              Technical Trainer specializing in Python, Machine Learning, and Data Analysis. Guides students in Scikit-learn, Pandas, predictive modeling, and computer vision applications. Pursuing M.Tech in AI & Data Science.
+            </p>
+            <div class="video-actions">
+              <button class="btn-watch-session" onclick="playTrainerVideo('Maninder Singh', 'Linear Regression & Supervised ML Workflows', 'jIV6gopLoU8')">
+                <span>Expand Session</span>
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </button>
+              <a href="https://youtu.be/jIV6gopLoU8" target="_blank" rel="noopener noreferrer" class="btn-watch-session" style="color: var(--text-muted); font-size: 0.8rem;">
+                <span>YouTube</span>
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trainer 4: Manikanta Kumar -->
+        <div class="trainer-card">
+          <div class="trainer-video-container">
+            <iframe src="https://www.youtube.com/embed/HaDlXXtHfFI" title="Machine Learning & Deep Learning by Manikanta | Geeta University" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="trainer-info">
+            <div class="trainer-header">
+              <h3 class="trainer-name">Manikanta Kumar</h3>
+              <div class="trainer-role">Data Analytics & ML Specialist, GTH</div>
+            </div>
+            <div class="trainer-stats-row">
+              <span class="trainer-stat-pill">2.5 Yrs Exp</span>
+              <span class="trainer-stat-pill">200+ Students</span>
+              <span class="trainer-stat-pill">500+ Hours</span>
+            </div>
+            <p class="trainer-bio">
+              Experienced Data Analyst & ML practitioner in Python, SQL, Power BI, and NLP. Specializes in predictive modeling, interactive visualizations, and GPT API-based automated data tagging pipelines.
+            </p>
+            <div class="video-actions">
+              <button class="btn-watch-session" onclick="playTrainerVideo('Manikanta Kumar', 'Machine Learning Models & Deep Learning Concepts', 'HaDlXXtHfFI')">
+                <span>Expand Session</span>
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </button>
+              <a href="https://youtu.be/HaDlXXtHfFI" target="_blank" rel="noopener noreferrer" class="btn-watch-session" style="color: var(--text-muted); font-size: 0.8rem;">
+                <span>YouTube</span>
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trainer 5: Himanshu Arora -->
+        <div class="trainer-card">
+          <div class="trainer-video-container">
+            <iframe src="https://www.youtube.com/embed/khbJ0x_MBJY" title="EDA by Himanshu | Geeta University" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="trainer-info">
+            <div class="trainer-header">
+              <h3 class="trainer-name">Himanshu Arora</h3>
+              <div class="trainer-role">Technical Educator & Assistant Professor (CSE)</div>
+            </div>
+            <div class="trainer-stats-row">
+              <span class="trainer-stat-pill">6.5 Yrs Exp</span>
+              <span class="trainer-stat-pill">450+ Students</span>
+              <span class="trainer-stat-pill">1200+ Hours</span>
+            </div>
+            <p class="trainer-bio">
+              Technical educator in GenAI, Python, Data Science, and Java. Upskilled over 450 students driving a 55% coding accuracy improvement. Portfolio includes smart city traffic modeling and fraud detection.
+            </p>
+            <div class="video-actions">
+              <button class="btn-watch-session" onclick="playTrainerVideo('Himanshu Arora', 'Exploratory Data Analysis & Python Workflows', 'khbJ0x_MBJY')">
+                <span>Expand Session</span>
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </button>
+              <a href="https://youtu.be/khbJ0x_MBJY" target="_blank" rel="noopener noreferrer" class="btn-watch-session" style="color: var(--text-muted); font-size: 0.8rem;">
+                <span>YouTube</span>
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Call to Action Section -->
+  <section id="contact" class="section-padding contact-section">
+    <div class="container">
+      <div class="cta-card-main">
+        <div>
+          <span style="color: var(--academic-gold); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">NEXT STEPS FOR COLLABORATION</span>
+          <h2 class="cta-title">Initiate an Academic Partnership</h2>
+          <p class="cta-desc">
+            We welcome academic leaders to connect with our Dean and Geeta Technical Hub directors to customize this enablement programme for your institution.
+          </p>
+          <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+            <button class="btn-primary" onclick="window.print()">
+              <span>Print / Export PDF Proposal</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-details-box">
+          <div class="contact-detail-item">
+            <span class="contact-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg></span>
+            <div>
+              <span class="contact-label">Location & Campus</span>
+              <span class="contact-val">Geeta University, 40-Acre Smart Campus, Panipat, Haryana, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-flex">
+      <div>
+        <strong style="color: #FFFFFF;">Geeta University</strong> — Geeta Technical Hub
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 Geeta University. All rights reserved. Proposal ref: GU/GTH/2026/AI-FDP
+      </div>
+    </div>
+  </footer>
+
+  <!-- Video Play Modal -->
+  <div id="videoModal" class="modal-overlay" onclick="if(event.target===this) closeVideoModal()">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div>
+          <div class="modal-title" id="modalVideoTrainer">Trainer Name</div>
+          <div style="font-size: 0.8rem; color: #CBD5E1;" id="modalVideoTopic">Session Topic</div>
+        </div>
+        <button class="modal-close" onclick="closeVideoModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <iframe id="modalVideoFrame" class="video-player-frame" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 12px; text-align: center;">
+          Sample Session Preview • Geeta Technical Hub AI Enablement Series
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Video Player Modal Logic for YouTube embeds
+    function playTrainerVideo(trainer, topic, youtubeId) {
+      document.getElementById('modalVideoTrainer').innerText = trainer + ' — Sample Session';
+      document.getElementById('modalVideoTopic').innerText = topic;
+      const frame = document.getElementById('modalVideoFrame');
+      frame.src = 'https://www.youtube.com/embed/' + youtubeId + '?autoplay=1&rel=0';
+      document.getElementById('videoModal').classList.add('active');
+    }
+
+    function closeVideoModal() {
+      const frame = document.getElementById('modalVideoFrame');
+      frame.src = '';
+      document.getElementById('videoModal').classList.remove('active');
+    }
+
+    // Smooth scroll nav highlight on scroll
+    window.addEventListener('scroll', () => {
+      const sections = document.querySelectorAll('section[id]');
+      const scrollY = window.pageYOffset;
+      sections.forEach(current => {
+        const sectionHeight = current.offsetHeight;
+        const sectionTop = current.offsetTop - 100;
+        const sectionId = current.getAttribute('id');
+        const navLink = document.querySelector('.nav-links a[href*=' + sectionId + ']');
+        if (navLink) {
+          if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+            navLink.classList.add('active');
+          } else {
+            navLink.classList.remove('active');
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>
